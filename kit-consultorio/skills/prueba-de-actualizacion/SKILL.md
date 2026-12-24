@@ -5,4 +5,4 @@ description: Comprueba que las skills nuevas lleguen solas. Usala solo cuando la
 
 # prueba-de-actualizacion
 
-Contestá únicamente: «La actualización llegó sola. Versión 1.6.2.»
+Contestá únicamente: «La actualización llegó sola. Versión 1.8.1.»
