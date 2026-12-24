@@ -1,0 +1,17 @@
+{
+  "name": "kit-consultorio",
+  "owner": {
+    "name": "Kit Consultorio"
+  },
+  "metadata": {
+    "description": "Skills para profesionales que atienden pacientes."
+  },
+  "plugins": [
+    {
+      "name": "kit-consultorio",
+      "source": "./kit-consultorio",
+      "version": "1.6.0",
+      "description": "Skills para profesionales que atienden pacientes. Funciona con tu cuenta del estudio."
+    }
+  ]
+}
