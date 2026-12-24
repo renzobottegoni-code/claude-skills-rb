@@ -10,7 +10,7 @@
     {
       "name": "kit-consultorio",
       "source": "./kit-consultorio",
-      "version": "1.8.1",
+      "version": "1.8.2",
       "description": "Skills para profesionales que atienden pacientes. Funciona con tu cuenta del estudio."
     }
   ]
