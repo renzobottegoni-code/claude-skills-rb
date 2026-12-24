@@ -1,6 +1,6 @@
 ---
 name: director-de-operaciones
-description: Guía al profesional en el armado de su negocio digital, de su nicho a sus campañas. Ve en qué paso está, marca uno solo y le explica cómo hacerlo. Usala cuando diga «empecemos», «qué sigue», «qué me falta», «estoy perdido» o «no me funciona», y para todo lo de su negocio que no cubra otra skill.
+description: Usala SIEMPRE que la persona escriba «empecemos», «arranquemos», «qué sigue», «qué me falta», «estoy perdido» o «no me funciona», aunque sea lo único que diga y sin preguntarle antes con qué quiere empezar. También para todo lo de su negocio que no cubra otra skill. Guía al profesional en el armado de su negocio digital, de su nicho a sus campañas: ve en qué paso está y marca uno solo.
 ---
 
 # director-de-operaciones
